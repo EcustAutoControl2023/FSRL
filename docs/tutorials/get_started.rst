@@ -14,7 +14,21 @@ Installation
 
 ..     $ pip install fsrl
 
-FSRL requires Python >= 3.8. You can install it from source by:
+FSRL requires Python >= 3.8. You can install it from source with ``uv``:
+
+.. code-block:: bash
+
+    $ git clone https://github.com/liuzuxin/fsrl.git
+    $ cd fsrl
+    $ uv sync
+
+If you are developing a parent project and want to consume this package as a local path dependency:
+
+.. code-block:: bash
+
+    $ uv add --editable ./extern-lib/fsrl
+
+``pip`` editable install is still supported:
 
 .. code-block:: bash
 
@@ -183,5 +197,4 @@ Logger features
 - The :meth:`store <fsrl.utils.BaseLogger.store>` can be called many times during one epoch and the data will be stored in a temporary buffer.
 - The :meth:`write <fsrl.utils.BaseLogger.write>` function logs metrics based on the ``average`` of previously stored data.
 - Print out stored data in tabular format for specific key metrics.
-
 

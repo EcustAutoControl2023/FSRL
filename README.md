@@ -102,7 +102,21 @@ Example training and evaluation scripts for both default MLP agent and customize
 
 ## 🛠️ Installation
 
-FSRL requires Python >= 3.8. You can install it from source by:
+FSRL requires Python >= 3.8.
+
+Install from source with `uv`:
+```shell
+git clone https://github.com/liuzuxin/fsrl.git
+cd fsrl
+uv sync
+```
+
+If you want to add this package into a parent project as a local path dependency:
+```shell
+uv add --editable ./extern-lib/fsrl
+```
+
+`pip` editable install is still supported:
 ```shell
 git clone https://github.com/liuzuxin/fsrl.git
 cd fsrl
@@ -236,4 +250,3 @@ FSRL is heavily inspired by the [Tianshou](https://tianshou.readthedocs.io/en/ma
 The main maintainers of this project are: [Zuxin Liu](https://zuxin.me/), [Zijian Guo](https://github.com/Ja4822).
 
 If you have any suggestions or find any bugs, please feel free to submit an issue or a pull request. We welcome contributions from the community! 
-
